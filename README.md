@@ -79,3 +79,5 @@ Config lives in `pyproject.toml`; the standalone scratch scripts under
 - Add a real background service mode (launchd/systemd)
 - Add health checks and metrics
 - Add integration hooks for DX APIs and job runners
+
+This is a test line in Cursor CLI.
